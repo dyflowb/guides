@@ -1,7 +1,7 @@
 ---
 title: Главная
 description: Документация и инструкции для Fishing Bot и Jobs Launcher
-icon: material/ferry
+icon: material/flag
 hide:
   - navigation
   - toc

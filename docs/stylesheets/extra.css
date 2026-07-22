@@ -1,0 +1,13 @@
+
+.md-button--mega {
+  color: #fff !important;
+  background-color: #d9272e !important;
+  border-color: #d9272e !important;
+}
+
+.md-button--mega:hover,
+.md-button--mega:focus {
+  color: #fff !important;
+  background-color: #b91f25 !important;
+  border-color: #b91f25 !important;
+}
